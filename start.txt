@@ -1,0 +1,144 @@
+House-Price-Prediction/
+│
+├── dataset/
+│   └── house_data.csv
+│
+├── model/
+│   └── house_model.pkl
+│
+├── notebooks/
+│   └── analysis.ipynb
+│
+├── app.py
+├── train.py
+├── requirements.txt
+└── README.md
+
+python -m venv .venv
+.venv/scrpts/activate
+pip install pandas numpy matplotlib scikit-learn jupyter flask joblib
+
+(1. NumPy
+
+NumPy = Numerical Python
+
+Used for:
+
+Mathematical operations
+Working with arrays
+Fast calculations
+
+import numpy as np
+
+numbers = np.array([1,2,3,4])
+
+print(numbers.mean())
+
+ans)2.5
+
+2)Pandas
+
+Pandas = Data handling library
+
+Used for:
+
+Reading datasets
+Cleaning data
+Manipulating tables
+
+Example dataset:
+
+Area	Bedrooms	Price
+1200	2	        50000
+2000	3	        90000
+
+Pandas loads this:
+code:
+-----
+import pandas as pd
+
+data = pd.read_csv("house_data.csv")
+
+print(data.head())
+
+3) Matplotlib
+
+Used for visualization.
+
+Example:
+
+You want to see:
+
+"Does house area increase price?"
+
+code:
+----
+
+import matplotlib.pyplot as plt
+
+plt.scatter(data["area"], data["price"])
+plt.show()
+
+4) Scikit-learn
+
+This is the main ML library.
+
+It provides:
+
+ML algorithms
+Data splitting
+Evaluation metrics
+
+Examples:
+
+Regression models:
+
+LinearRegression()
+
+DecisionTreeRegressor()
+
+RandomForestRegressor()
+
+Instead of writing the algorithm mathematics yourself, we use these implementations.
+
+5) Jupyter Notebook
+Jupyter Notebook is for experimenting.
+
+It allows you to run:
+
+code:
+----
+data.head()
+
+and immediately see results.
+
+Useful for:
+
+Trying code
+Graphs
+Understanding data
+
+7) Flask
+
+Flask is a web framework.
+
+
+
+what actual happens?
+
+house_data.csv
+        |
+        ↓
+Read dataset
+        |
+        ↓
+Clean data
+        |
+        ↓
+Train ML model
+        |
+        ↓
+Save model
+        |
+        ↓
+house_model.pkl

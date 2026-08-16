@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>House Price Prediction</title>
+</head>
+
+<body>
+
+<h1>House Price Prediction</h1>
+
+<form action="/predict" method="POST">
+
+    <label>Area:</label>
+    <input type="number" name="area">
+
+    <br><br>
+
+    <label>Bedrooms:</label>
+    <input type="number" name="bedrooms">
+
+    <br><br>
+
+    <label>Bathrooms:</label>
+    <input type="number" name="bathrooms">
+
+    <br><br>
+
+    <button type="submit">
+        Predict
+    </button>
+
+</form>
+
+
+{% if prediction %}
+<h2>
+Predicted Price: ${{prediction}}
+</h2>
+{% endif %}
+
+
+</body>
+</html>
